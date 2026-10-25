@@ -43,6 +43,7 @@ A list of awesome dit projects and papers for dit accelerations.
 - [Ca2-VDM: Efficient Autoregressive Video Diffusion Model with Causal Generation and Cache Sharing](https://arxiv.org/abs/2411.16375) by Gao, Kaifeng, et al., ICML 2025
 
 ### Sparse Attention<a id="section2_sparse_attention"></a>
+- [Block Sparse Attention with Log-Linear Complexity](https://arxiv.org/abs/2609.31093) by ByteDance Seed, arXiv 2026
 - [Fast Video Generation with Sliding Tile Attention](https://arxiv.org/abs/2502.04507) by Zhang, Peiyuan, et al., ICML 2026
 - [Radial Attention: $O(n \log n)$ Sparse Attention with Energy Decay for Long Video Generation](https://arxiv.org/abs/2506.19852) by Li, Xingyang, et al., NeurIPS 2025
 - [XAttention: Block Sparse Attention with Antidiagonal Scoring](https://arxiv.org/abs/2503.16428) by Xu, Ruyi, et al., ICML 2025
@@ -83,3 +84,4 @@ A list of awesome dit projects and papers for dit accelerations.
 
 ## Tutorials & Blogs<a id="section3"></a>
 - [TinyML and Efficient Deep Learning Computing](https://hanlab.mit.edu/courses/2023-fall-65940)
+- [Statistics behind Block Sparse Attention](https://guangxuanx.com/blog/block-sparse-attn-stats.html)
