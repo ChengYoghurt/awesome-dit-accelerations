@@ -1,3 +1,5 @@
+
+
 # Awesome-DiT-Accelerations
 
 A list of awesome dit projects and papers for dit accelerations.
@@ -56,7 +58,7 @@ A list of awesome dit projects and papers for dit accelerations.
 - [RotateAttention: RoPE-Aware Rotation and Range Rectification for INT4 Quantized Attention in Video Generation](https://arxiv.org/abs/2607.02584) by Liu, Yaofu, et al., arXiv 2026
 - [OrbitQuant: Data-Agnostic Quantization for Image and Video Diffusion Transformers](https://arxiv.org/pdf/2607.02461) by Lee, Donghyun, et al., arXiv 2026
 - [SpecQuant: Spectral Decomposition and Adaptive Truncation for Ultra-Low-Bit LLMs Quantization](https://arxiv.org/abs/2511.11663) by Zhao, Zhixiong, et al., AAAI 2026
-- [SemanticDialect: Semantic-Aware Mixed-Format Quantization for Video Diffusion Transformers](https://arxiv.org/abs/2603.02883) by Jang, Wonsuk, and Thierry Tambe., arXiv 2026
+- [SemanticDialect: Semantic-Aware Mixed-Format Quantization for Video Diffusion Transformers](https://arxiv.org/abs/2603.02883) by Jang, Wonsuk, and Thierry Tambe, arXiv 2026
 - [PAROAttention: Pattern-Aware ReOrdering for Efficient Sparse and Quantized Attention in Visual Generation Models](https://arxiv.org/abs/2506.16054) by Zhao, Tianchen, et al., arXiv 2025
 - [SageAttention: Accurate 8-Bit Attention for Plug-and-play Inference Acceleration](https://arxiv.org/abs/2410.02367) by Zhang, Jintao, et al., ICLR 2025
 - [SageAttention2: Efficient Attention with Thorough Outlier Smoothing and Per-thread INT4 Quantization](https://arxiv.org/abs/2411.10958) by Zhang, Jintao, et al., ICML 2025
